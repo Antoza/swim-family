@@ -1,7 +1,7 @@
 {
-  "name": "Swim Family",
-  "short_name": "Swim Family",
-  "description": "Tempi e gare di Nello e Ilenia",
+  "name": "Swim Tracking",
+  "short_name": "Swim Tracking",
+  "description": "Gare, tempi e progressi",
   "id": "./",
   "start_url": "./",
   "scope": "./",
