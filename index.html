@@ -231,9 +231,10 @@ function initAthleteFilter() {
     const selected = filter.value;
     const selectedNew = athleteSelect.value;
 
-    const athletes = [...new Set(
-        data.map(x => x.athlete).filter(Boolean)
-    )].sort();
+    const athletes = availableAthletes
+    .map(a => a.name)
+    .filter(Boolean)
+    .sort((a, b) => a.localeCompare(b, 'it'));
 
     // Menu Risultati
     filter.innerHTML =
